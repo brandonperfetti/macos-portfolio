@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/files/resume.pdf",
+      "destination": "https://bpos.brandonperfetti.com/resume",
+      "statusCode": 308
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://bpos.brandonperfetti.com/",
+      "statusCode": 308
+    }
+  ]
+}
